@@ -10,6 +10,7 @@
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/EDIGA-SHIVA/LeetCode_Problems/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0283-move-zeroes](https://github.com/EDIGA-SHIVA/LeetCode_Problems/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/EDIGA-SHIVA/LeetCode_Problems/tree/master/0485-max-consecutive-ones) |
+| [0713-subarray-product-less-than-k](https://github.com/EDIGA-SHIVA/LeetCode_Problems/tree/master/0713-subarray-product-less-than-k) |
 ## Two Pointers
 |  |
 | ------- |
@@ -22,6 +23,7 @@
 |  |
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/EDIGA-SHIVA/LeetCode_Problems/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0713-subarray-product-less-than-k](https://github.com/EDIGA-SHIVA/LeetCode_Problems/tree/master/0713-subarray-product-less-than-k) |
 ## Sorting
 |  |
 | ------- |
@@ -42,4 +44,12 @@
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/EDIGA-SHIVA/LeetCode_Problems/tree/master/0042-trapping-rain-water) |
+## Sliding Window
+|  |
+| ------- |
+| [0713-subarray-product-less-than-k](https://github.com/EDIGA-SHIVA/LeetCode_Problems/tree/master/0713-subarray-product-less-than-k) |
+## Prefix Sum
+|  |
+| ------- |
+| [0713-subarray-product-less-than-k](https://github.com/EDIGA-SHIVA/LeetCode_Problems/tree/master/0713-subarray-product-less-than-k) |
 <!---LeetCode Topics End-->
